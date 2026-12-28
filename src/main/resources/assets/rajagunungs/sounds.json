@@ -1,0 +1,27 @@
+{
+ "hitung": {
+  "sounds": [
+   "rajagunungs:hitung"
+  ]
+ },
+ "mulai": {
+  "sounds": [
+   "rajagunungs:mulai"
+  ]
+ },
+ "rebut": {
+  "sounds": [
+   "rajagunungs:rebut"
+  ]
+ },
+ "menang": {
+  "sounds": [
+   "rajagunungs:menang"
+  ]
+ },
+ "badai": {
+  "sounds": [
+   "rajagunungs:badai"
+  ]
+ }
+}

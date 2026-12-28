@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "rajagunungs",
+  "version": "3.0.0",
+  "name": "Raja Gunung Es",
+  "description": "King of the Hill: rebutan puncak gunung es.",
+  "environment": "*",
+  "icon": "assets/rajagunungs/icon.png",
+  "entrypoints": { "main": ["id.koth.KothMod"] },
+  "mixins": ["rajagunungs.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
